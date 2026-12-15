@@ -1,36 +1,15 @@
 
 <p align="center" style="display: block; vertical-align: middle">
-
-<img src="https://img.shields.io/travis/tuomashatakka/reduced-dark-ui.svg?style=flat-square" />
-
-  &nbsp;&nbsp;&nbsp;&nbsp;
   
-<img src="assets/logo/logo-glyph.png" width=20 height=20 style="display: inline-block; vertical-align: baseline" />
-  <a href="https://atom.io/themes/reduced-dark-ui" style="display: inline-block; vertical-align: baseline">
-  <img src="https://img.shields.io/apm/dm/reduced-dark-ui.svg?style=flat-square" style="display: inline-block; vertical-align: baseline">
-  </a>
-
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <img src="https://github.com/favicon.ico" width=20 height=20 style="display: inline-block; vertical-align: baseline" />
-  <a href="https://github.com/tuomashatakka/reduced-dark-ui/issues" style="display: inline-block; vertical-align: baseline">
-  <img src="https://img.shields.io/github/issues/tuomashatakka/reduced-dark-ui.svg?style=flat-square" style="display: inline-block; vertical-align: baseline">
-  </a>
-
-  &nbsp;&nbsp;&nbsp;&nbsp;
-
-  <img src="https://atom.io/favicon.ico" width=20 height=20 style="display: inline-block; vertical-align: baseline"/>
-  <a href="https://atom.io/themes/reduced-dark-ui" style="display: inline-block; vertical-align: baseline">
-  <img src="https://img.shields.io/apm/v/reduced-dark-ui.svg?style=flat-square" style="display: inline-block; vertical-align: baseline">
-  </a>
+<img src="assets/logo/logo-glyph.png" width="45%" style="display: block; vertical-align: baseline" />
 
 </p>
 
+reduced dark UI; this project was a literal all-inclusive user interface ~~theme~~ overhaul for the beloved atom.io (who remembers brackets though lol).
 
-**Please note that the custom view for the theme settings is deactivated until the Atom's 1.16 update.**
+what atom didn't expose i monkeypatched, <sub>as in this was the only theme with a dedicated settings page *in the app's own settings*.</sub>
 
-    
-<img src="assets/logo/logo.png" style="width: auto; height: 8vh; margin: 0 auto; display: block; text-align: center;" alt="Reduced Dark UI" />
+~~**Please note that the custom view for the theme settings is deactivated until the Atom's 1.16 update.**~~
 
 
 # ✂︎ - **Reduced Dark** UI theme <sup><sub><sub> - - - - cut here </sub></sub></sup>
@@ -167,3 +146,8 @@ See [LICENSE.md](license) for the regular boring license detail stuff.
 [ss1]: assets/ss2016-10.png
 [ss2]: assets/ss2016-11.png
 [ss3]: assets/ss2016-12.png
+
+
+    
+<img src="assets/logo/logo.png" style="width: auto; height: 8vh; margin: 0 auto; display: block; text-align: center;" alt="Reduced Dark UI" />
+
