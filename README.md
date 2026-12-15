@@ -5,7 +5,7 @@
 
   &nbsp;&nbsp;&nbsp;&nbsp;
   
-<img src="https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/logo/logo-glyph.png" width=20 height=20 style="display: inline-block; vertical-align: baseline" />
+<img src="assets/logo/logo-glyph.png" width=20 height=20 style="display: inline-block; vertical-align: baseline" />
   <a href="https://atom.io/themes/reduced-dark-ui" style="display: inline-block; vertical-align: baseline">
   <img src="https://img.shields.io/apm/dm/reduced-dark-ui.svg?style=flat-square" style="display: inline-block; vertical-align: baseline">
   </a>
@@ -30,7 +30,7 @@
 **Please note that the custom view for the theme settings is deactivated until the Atom's 1.16 update.**
 
     
-<img src="https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/logo/logo.png" style="width: auto; height: 8vh; margin: 0 auto; display: block; text-align: center;" alt="Reduced Dark UI" />
+<img src="assets/logo/logo.png" style="width: auto; height: 8vh; margin: 0 auto; display: block; text-align: center;" alt="Reduced Dark UI" />
 
 
 # ✂︎ - **Reduced Dark** UI theme <sup><sub><sub> - - - - cut here </sub></sub></sup>
@@ -41,7 +41,7 @@
 > it ships with a solid base at its current state. No major usage-blocking bugs should be expected.
 > Contributions and raising issues are more than welcome - as well as any other feedback!
 
-![display](https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/settings_colors_compact.png)
+![display](assets/preview/2017%20February/settings_colors_compact.png)
 
 
 ### ⏚ About
@@ -53,7 +53,7 @@ Hella lotta configuration options. Seriously, it is like candyland.
 
 **Feedback is great** ly valuable and appreciated. Please do raise an issue if you have any problems.
 
-<img src='https://tuomashatakka.github.io/reduced-dark-ui/assets/ss2016-11.png' style='float: right; width: 25%; margin: 4%' />
+<img src='assets/ss2016-11.png' style='float: right; width: 25%; margin: 4%' />
 
 
 ### ∞ Key features
@@ -84,18 +84,18 @@ I actually surprised myself how f***ing awesome and usable it turned out to be!
 ### ☂ Screenshots
 
 The following are actual footage from the theme. Screenshots may be a version or two old, so minor differences to the actual end-product may occur :(
-More screenshots may be found on the repository's [assets/preview](http://github.com/tuomashatakka/reduced-dark-ui/blob/master/assets/preview) folder.
+More screenshots may be found in the repository's [assets/preview](assets/preview) folder.
 
 <table>
 <tr>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/settings_core.png' /><br/>
+    <img src='assets/preview/2017%20February/settings_core.png' /><br/>
     Core settings
   </td>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/iconpicker_vertical.png' /><br/>
+    <img src='assets/preview/2017%20February/iconpicker_vertical.png' /><br/>
     Icon picker
   </td>
 
@@ -103,12 +103,12 @@ More screenshots may be found on the repository's [assets/preview](http://github
 <tr>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/settings_layout_fullscreen.png' /><br/>
+    <img src='assets/preview/2017%20February/settings_layout_fullscreen.png' /><br/>
     Theme layout settings view
   </td>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/treeview_overview2.png' /><br/>
+    <img src='assets/preview/2017%20February/treeview_overview2.png' /><br/>
     Tree view
   </td>
 
@@ -116,12 +116,12 @@ More screenshots may be found on the repository's [assets/preview](http://github
 <tr>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/settings_colors_fullscreen.png' /><br/>
+    <img src='assets/preview/2017%20February/settings_colors_fullscreen.png' /><br/>
     Color configuration view
   </td>
 
   <td>
-    <img src='https://tuomashatakka.gitlab.io/atom-ui-reduced-dark/assets/preview/2017%20February/settings_package_cards.png' /><br/>
+    <img src='assets/preview/2017%20February/settings_package_cards.png' /><br/>
     Package listing in settings
   </td>
 
@@ -163,7 +163,7 @@ Feel free to fork for creating a new theme, but please kindly mention this repo.
 See [LICENSE.md](license) for the regular boring license detail stuff.
 
 
-[logo]: https://tuomashatakka.github.io/reduced-dark-ui/assets/re-logo.svg
-[ss1]: https://tuomashatakka.github.io/reduced-dark-ui/assets/ss2016-10.png
-[ss2]: https://tuomashatakka.github.io/reduced-dark-ui/assets/ss2016-11.png
-[ss3]: https://tuomashatakka.github.io/reduced-dark-ui/assets/ss2016-12.png
+[logo]: assets/logo/re-logo.svg
+[ss1]: assets/ss2016-10.png
+[ss2]: assets/ss2016-11.png
+[ss3]: assets/ss2016-12.png
